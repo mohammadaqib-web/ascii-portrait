@@ -12,6 +12,8 @@ import {
   ChevronDown,
   Maximize2,
   Minimize2,
+  Instagram,
+  InstagramIcon,
 } from "lucide-react";
 import "./styles.css";
 
@@ -222,11 +224,11 @@ function App() {
         </nav>
         <a
           className="github-link"
-          href="https://github.com"
+          href="https://instagram.com/userinmotion._"
           target="_blank"
           rel="noreferrer"
         >
-          <Github size={16} /> <span>Open source</span>
+          <InstagramIcon size={16} /> <span>Instagram</span>
         </a>
       </header>
 
