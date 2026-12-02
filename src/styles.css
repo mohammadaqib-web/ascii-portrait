@@ -1077,7 +1077,7 @@ footer > span {
 
 /* Fullscreen */
 
-/* .preview-stage:fullscreen .ascii-portrait-container {
+.preview-stage:fullscreen .ascii-portrait-container {
   width: 100%;
   height: 100%;
 }
@@ -1085,7 +1085,7 @@ footer > span {
 .preview-stage:fullscreen .ascii-portrait-container:hover
 .animated-portrait {
   transform: scale(1.02);
-} */
+}
 
 /* Touch devices */
 /* 

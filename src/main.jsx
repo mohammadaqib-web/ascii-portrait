@@ -57,7 +57,7 @@ function App() {
   const [width, setWidth] = useState(100);
   const [contrast, setContrast] = useState(1.25);
   const [brightness, setBrightness] = useState(0);
-  const [invert, setInvert] = useState(false);
+  const [invert, setInvert] = useState(true);
   const [color, setColor] = useState(false);
   const [charset, setCharset] = useState("Standard");
   const [busy, setBusy] = useState(false);
